@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+  <!-- Include A-Frame and AR.js libraries -->
+  <script src="https://aframe.io"></script>
+  <script src="https://githack.com"></script>
+  
+  <body style="margin : 0px; overflow: hidden;">
+    <!-- Initialize the AR scene with the webcam -->
+    <a-scene embedded arjs>
+      <!-- Define the 'Hiro' marker as the trigger -->
+      <a-marker preset="hiro">
+        <!-- Display a simple yellow box on top of the marker -->
+        <a-box position="0 0.5 0" material="color: yellow;"></a-box>
+      </a-marker>
+      <!-- Standard camera to view the scene -->
+      
+    </a-scene>
+  </body>
+</html>
